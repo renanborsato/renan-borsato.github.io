@@ -1,3 +1,4 @@
+import { movieListReport } from "./movielistReport";
 // Personal content adapted from the supplied portfolio draft.
 export const introduction = [
   "I’m Renan, an IT student at Ensign College preparing for a career in software development. I enjoy understanding how things work and building solutions that make life easier. My interest in technology began with games, MS Paint, and PowerPoint on my family’s computer. Studying industrial automation later introduced me to programming in C and the challenge of turning an idea into a working machine.",
@@ -36,6 +37,28 @@ export const principles = [
 ];
 
 export const projects = [
+  {
+    "id": "movielist",
+    "kind": "Web application · Live",
+    "title": "MovieList",
+    "context": "Movie discovery and personal movie lists",
+    "peerFeedback": "Peer testing confirmed that guest-list creation worked, but revealed difficulties adding movies and errors loading movie data and importing guest lists into an account. The reviewer appreciated the guest-access option and attention to data protection. I used this feedback to implement clearer movie-addition controls, error recovery, and stronger guest-data preservation in the local refinement described below.",
+    "refinement": {
+      "status": "Source refinements completed · Local checks passed · Live acceptance pending",
+      "report": movieListReport,
+    },
+    "role": "Website development and deployment",
+    "tools": "React, Vite, TMDB API, Appwrite, browser storage, and Vercel",
+    "links": [
+      { "label": "Visit MovieList", "url": "https://movielist-renan.vercel.app/" },
+      { "label": "View source on GitHub", "url": "https://github.com/renanborsato/movielist" }
+    ],
+    "paragraphs": [
+      "I built MovieList to help people discover movies and organize personal movie lists. Users can search movies, view details and posters, create or delete lists, add or remove movies, and rate them from zero to five stars. The interface supports English, Spanish, and Portuguese, with light and dark themes and color choices.",
+      "The current version migrates the original React and Quarkus project to a React and Vite application with Appwrite accounts and data services, deployed on Vercel. A key challenge is moving guest lists from browser storage into an account without losing data: each local list is removed only after its cloud write succeeds, and failed imports can be retried. Movie requests go through a restricted server-side TMDB proxy. The repository includes tests for guest persistence, import failures and retries, and proxy boundaries.",
+      "This project connects service with practical choices about privacy and reliability. People can start as guests, while account lists are private to their owner. Protecting lists during account import reflects respect for the time users invest in the application. Integrity also means explaining limitations clearly: clearing browser data removes guest lists, and the community, profile, and settings pages remain placeholders. Accessibility and clear data-storage explanations are areas I want to keep reviewing as I refine the application."
+    ]
+  },
   {
     "id": "robot",
     "kind": "Technical project · Completed",
@@ -109,7 +132,7 @@ export const materials = [
     "id": "dc58",
     "letter": "c",
     "title": "Doctrine and Covenants 58:27–28 — Initiative and agency",
-    "description": "This passage encourages willing action. It connects my spiritual commitments with taking responsibility for projects and career preparation. Application: seek feedback and begin useful work without waiting for someone to direct every step.",
+    "description": "This passage encourages willing action. For my Week 4 reflection, I connect agency with choosing to build MovieList, seek feedback, and address problems another person encountered. The result is an opportunity to practice both technical responsibility and humility. Application: document one choice I made, its effect on someone else, and a useful next action instead of waiting for every uncertainty to disappear.",
     "chapter": "Doctrine and Covenants 58",
     "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/58?lang=eng",
     "verse": "27"
@@ -149,5 +172,16 @@ export const materials = [
     "chapter": "Articles of Faith 1",
     "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng",
     "verse": "13"
+  },
+  {
+    "id": "wirthlin",
+    "letter": "i",
+    "title": "Come What May, and Love It — Responding to setbacks",
+    "description": "Elder Joseph B. Wirthlin connects growth through adversity with an eternal perspective and trust in Heavenly Father and Jesus Christ. I can apply that counsel when a project fails or career plans feel uncertain: acknowledge the problem, respond patiently, and keep making responsible choices. Application: use the next setback as a prompt to identify what I can change and seek help where I need it.",
+    "chapter": "Come What May, and Love It",
+    "url": "https://www.churchofjesuschrist.org/study/general-conference/2008/10/come-what-may-and-love-it?lang=eng",
+    "author": "Wirthlin, J. B.",
+    "date": "2008, October",
+    "citation": "Wirthlin, 2008"
   }
 ];

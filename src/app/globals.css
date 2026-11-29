@@ -93,6 +93,8 @@
   .resume-entries { display: grid; gap: 32px; }
   .bullet-list { list-style: disc; padding-left: 22px; margin-top: 14px; }
   .bullet-list li + li { margin-top: 6px; }
+  .ethical-response { padding-left: 24px; margin: 16px 0; }
+  .ethical-response li + li { margin-top: 16px; }
   .skills-list { display: grid; gap: 16px; }
   dt { font-weight: 700; }
   dd { margin: 3px 0 0; }
@@ -104,6 +106,29 @@
   .project-facts dd { color: var(--muted); }
   .project-story { display: grid; gap: 24px; font-size: 1rem; }
   .project-story h4 { margin-bottom: 8px; }
+  .peer-review { margin-top: 44px; padding: 32px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+  .peer-review h3 { margin: 10px 0; font-size: 1.4rem; }
+  .peer-review > .meta { margin-bottom: 20px; }
+  .peer-review-details { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .peer-review-details summary { cursor: pointer; font-weight: 600; color: var(--blue); }
+  .peer-review-content h4 { margin: 28px 0 12px; }
+  .peer-review-content p + p { margin-top: 16px; }
+  .refinement-report { grid-column: 1 / -1; min-width: 0; border-top: 1px solid var(--line); padding-top: 32px; font-size: 1rem; }
+  .refinement-report > h4 { font-size: 1.35rem; margin: 0 0 8px; }
+  .refinement-report > h5 { font-size: 1.1rem; margin: 30px 0 12px; }
+  .refinement-report > p { max-width: 80ch; }
+  .refinement-report > .meta { margin-bottom: 20px; }
+  .refinement-cases { display: grid; gap: 20px; }
+  .refinement-case { border: 1px solid var(--line); border-radius: 6px; padding: 24px; }
+  .refinement-case h6 { font-size: 1.05rem; margin: 0 0 20px; line-height: 1.4; }
+  .refinement-case dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px 32px; }
+  .refinement-case dd { color: var(--muted); }
+  .validation-table-wrap { overflow-x: auto; }
+  .validation-table { width: 100%; border-collapse: collapse; font-size: .9rem; text-align: left; }
+  .validation-table caption { text-align: left; margin-bottom: 12px; font-weight: 600; }
+  .validation-table th, .validation-table td { padding: 14px; border: 1px solid var(--line); vertical-align: top; }
+  .validation-table thead { background: var(--tint); }
+  .validation-table code { overflow-wrap: anywhere; }
   .principle { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 56px; padding: 36px 0; border-top: 1px solid var(--line); }
   .principle-title > span { font-family: var(--mono); font-size: .8rem; }
   .principle-title h3 { margin-top: 12px; font-size: 1.4rem; }
@@ -116,7 +141,12 @@
   .citation a { color: var(--muted); }
   .essay { margin-left: auto; margin-right: auto; }
   .essay h3 { font-size: 1.35rem; margin-bottom: 20px; }
+  .essay .week-four-reflection { margin-top: 48px; }
   .essay h4 { margin: 28px 0 14px; }
+  .essay [id] { scroll-margin-top: calc(var(--nav-height, 80px) + 24px); }
+  .essay-navigation { margin: 24px 0 36px; padding: 18px 22px; border: 1px solid var(--line); border-radius: 6px; background: var(--tint); }
+  .essay-navigation ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+  .essay-navigation a { display: inline-block; padding: 10px 0; overflow-wrap: anywhere; }
   .essay > .meta { margin-top: -10px; margin-bottom: 24px; }
   .reference-list { max-width: 86ch; padding-left: 24px; list-style: none; }
   .reference-list li { padding-left: 24px; text-indent: -24px; margin: 0 0 24px; line-height: 1.8; overflow-wrap: anywhere; }
