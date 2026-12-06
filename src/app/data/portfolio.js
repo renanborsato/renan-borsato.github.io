@@ -3,7 +3,7 @@ import { movieListReport } from "./movielistReport";
 export const introduction = [
   "I’m Renan, an IT student at Ensign College preparing for a career in software development. I enjoy understanding how things work and building solutions that make life easier. My interest in technology began with games, MS Paint, and PowerPoint on my family’s computer. Studying industrial automation later introduced me to programming in C and the challenge of turning an idea into a working machine.",
   "Today, I am building my full stack development skills and helping other students learn math and computer science. Tutoring has taught me that understanding a technical problem is only part of the work. Explaining it clearly, listening patiently, and helping someone gain confidence matter just as much.",
-  "My work is guided by service, learning through study and faith, and humility and integrity. This portfolio brings those commitments together through my projects, professional experience, and reflections. As I work toward graduation in April 2027, my goal is to develop useful software, communicate honestly, and keep learning as technology changes."
+  "My work is guided by service, learning through study and faith, and humility and integrity. This portfolio brings those commitments together through my projects, professional experience, and reflections. As I work toward my expected graduation on August 13, 2027, my goal is to develop useful software, communicate honestly, and keep learning as technology changes."
 ];
 
 export const principles = [

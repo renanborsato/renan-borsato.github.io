@@ -65,7 +65,7 @@ export default function ActionPlan() {
           <div>
             <h4>Explain my work and learn from a developer</h4>
             <p>
-              By March 31, 2027, ahead of my expected April graduation, I will
+              By March 31, 2027, ahead of my expected graduation on August 13, 2027, I will
               prepare and practice a two-minute explanation of what I built
               in MovieList, how I responded to peer feedback, and what I will
               improve next. I will speak with one working developer or alumnus

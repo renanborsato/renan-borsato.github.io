@@ -9,7 +9,7 @@ export default function About() {
       <p className="prose">I bring experience in programming, robotics, and one-on-one math and computer science tutoring. I am developing full stack application skills and preparing for software development opportunities, with a focus on practical problem solving, clear technical communication, and helping learners build independent understanding.</p>
     </div>
     <div className="resume-row"><h3>Education</h3><div className="resume-entries">
-      <article><h4>Bachelor of Applied Science (BAS) in Information Technology, Software Engineering</h4><p className="meta">Ensign College · Expected April 2027</p></article>
+      <article><h4>Bachelor of Applied Science (BAS) in Information Technology, Software Engineering</h4><p className="meta">Ensign College · Expected August 13, 2027</p></article>
       <article><h4>Technical Diploma in Industrial Automation</h4><p className="meta">Federal Institute of Education, Science and Technology · São José dos Campos, Brazil · December 2019</p><p>Studies in programming, robotics, and automation, including a self-balancing robot project completed in 2019.</p></article>
     </div></div>
     <div className="resume-row"><h3>Skills</h3><dl className="skills-list">
