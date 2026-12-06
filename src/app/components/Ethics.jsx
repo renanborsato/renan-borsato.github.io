@@ -44,7 +44,10 @@ export default function Ethics() {
           information has been exposed. According to the{" "}
           <a href="#ref-doj">U.S. Department of Justice (2022)</a>, attackers
           stole records associated with approximately 57 million Uber users and
-          600,000 driver’s license numbers. Uber paid the attackers $100,000 in
+          600,000 driver’s license numbers.
+        </p>
+        <p>
+          Uber paid the attackers $100,000 in
           December 2016, and nondisclosure agreements falsely stated that no
           data had been taken or stored. The breach was disclosed publicly and
           to the Federal Trade Commission in November 2017.
@@ -63,7 +66,10 @@ export default function Ethics() {
           discovering it. A company entrusted with personal information has a
           responsibility to respond honestly and consider the people affected.
           Treating a serious intrusion as a routine bug bounty matter obscures
-          the harm and misrepresents what happened. Concealment can prevent
+          the harm and misrepresents what happened.
+        </p>
+        <p>
+          Concealment can prevent
           affected people from evaluating their exposure and undermines the
           trust needed between a company, its users, and those responsible for
           oversight. The DOJ’s account documents a deliberate effort to keep the
@@ -72,15 +78,15 @@ export default function Ethics() {
         </p>
         <h4>Essential ethical principles</h4>
         <p>
-          I would prioritize honesty, responsibility, respect for privacy, and
-          fairness. Honesty requires an accurate account of the breach.
-          Responsibility means containing the harm and accepting oversight.
-          Respect for privacy means protecting exposed information and limiting
-          further disclosure. Fairness means considering the people whose
-          information was stolen, rather than asking them to carry the risk
-          while the company protects its reputation.
+          I would apply four principles to the response.
         </p>
-        <h4>An alternative response</h4>
+        <ul className="bullet-list">
+          <li><strong>Honesty.</strong> Give an accurate account of the breach.</li>
+          <li><strong>Responsibility.</strong> Contain the harm and accept oversight.</li>
+          <li><strong>Privacy.</strong> Protect exposed information and limit further disclosure.</li>
+          <li><strong>Fairness.</strong> Consider the risks faced by the people whose information was stolen.</li>
+        </ul>
+        <h4 id="ethical-response" tabIndex={-1}>An alternative response</h4>
         <p>
           I would treat the incident as a security breach and organize a
           documented response instead of disguising the payment as a routine bug
@@ -158,7 +164,7 @@ export default function Ethics() {
           enable further attacks. These are expected benefits of my proposed
           response, not outcomes demonstrated by the historical case.
         </p>
-        <h4>What I would carry into my work</h4>
+        <h4 id="ethics-professional-lessons" tabIndex={-1}>What I would carry into my work</h4>
         <p>
           My assessment is that professional integrity requires accurate
           incident documentation and communication through the appropriate
@@ -186,12 +192,15 @@ export default function Ethics() {
           technology can arise after a technical failure, when people decide how
           to describe it and whose interests to protect. I believe the
           responsibility to affected users should guide the response, even when
-          honesty creates uncomfortable consequences. In my future work, I want
-          to report concerns through appropriate channels, document what I know
-          accurately, and ask for guidance when a request appears misleading. If
-          pressured to minimize a problem, I would explain the concern and seek
-          further review through the organization’s established escalation
-          process. This exercise connects my faith with professional
+          honesty creates uncomfortable consequences.
+        </p>
+        <ul className="bullet-list">
+          <li><strong>Report concerns.</strong> Use the appropriate channels and document what I know accurately.</li>
+          <li><strong>Ask for guidance.</strong> Raise questions when a request appears misleading.</li>
+          <li><strong>Seek further review.</strong> If pressured to minimize a problem, explain the concern and use the organization’s established escalation process.</li>
+        </ul>
+        <p>
+          This exercise connects my faith with professional
           responsibility: integrity requires truthful action when the outcome is
           uncertain, and care for others requires considering the people who
           depend on the systems I help build.

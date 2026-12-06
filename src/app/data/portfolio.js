@@ -42,7 +42,20 @@ export const projects = [
     "kind": "Web application · Live",
     "title": "MovieList",
     "context": "Movie discovery and personal movie lists",
-    "peerFeedback": "Peer testing confirmed that guest-list creation worked, but revealed difficulties adding movies and errors loading movie data and importing guest lists into an account. The reviewer appreciated the guest-access option and attention to data protection. I used this feedback to implement clearer movie-addition controls, error recovery, and stronger guest-data preservation in the local refinement described below.",
+    "peerFeedback": [
+      {
+        "label": "What worked",
+        "text": "The reviewer created a guest list and appreciated the guest-access option and attention to data protection."
+      },
+      {
+        "label": "What needed work",
+        "text": "The reviewer had difficulty adding movies and encountered errors loading movie data and importing guest lists into an account."
+      },
+      {
+        "label": "What I changed",
+        "text": "I clarified the movie-addition controls, improved error recovery, and strengthened guest-data preservation in the local refinement described below."
+      }
+    ],
     "refinement": {
       "status": "Source refinements completed · Local checks passed · Live acceptance pending",
       "report": movieListReport,

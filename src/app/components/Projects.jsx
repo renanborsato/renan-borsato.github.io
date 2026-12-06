@@ -14,7 +14,16 @@ export default function Projects() {
         {project.refinement && <p className="meta"><a href={`#${project.id}-refinement-report`}>Read the refinement report</a></p>}
       </div>
       <div className="prose project-story">{project.paragraphs.map((paragraph, i) => <div key={paragraph}><h4>{["The work", "Challenge & outcome", "What I learned · Faith & growth"][i]}</h4><p>{paragraph}</p></div>)}
-        {project.peerFeedback && <div><h4>Peer feedback & response</h4><p>{project.peerFeedback}</p></div>}
+        {project.peerFeedback && (
+          <div>
+            <h4>Peer feedback & response</h4>
+            <ul className="bullet-list">
+              {project.peerFeedback.map(({ label, text }) => (
+                <li key={label}><strong>{label}.</strong> {text}</li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
       {project.refinement && <RefinementReport projectId={project.id} refinement={project.refinement} />}
     </article>)}</div>

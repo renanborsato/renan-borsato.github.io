@@ -27,11 +27,6 @@ export default function Reflection() {
             <li>
               <a href="#agency-reflection">Week 4: agency</a>
             </li>
-            <li>
-              <a href="#portfolio-spiritual-review">
-                Week 5: portfolio review and spiritual growth
-              </a>
-            </li>
           </ul>
         </nav>
         <h3 id="temple-reflection" tabIndex={-1}>
@@ -41,8 +36,10 @@ export default function Reflection() {
         <p>
           In October 2026, I visited the Saratoga Springs Utah Temple. Being in
           the temple helped me feel peace and safety and gave me an opportunity
-          to reflect on my faith and the direction of my life. That experience
-          matters to me as I prepare for a career in technology. I am still
+          to reflect on my faith and the direction of my life.
+        </p>
+        <p>
+          That experience matters to me as I prepare for a career in technology. I am still
           figuring out my professional direction, and I want to make room for
           spiritual peace while working toward my goals. My education is
           preparing me to develop technical abilities, while my faith helps me
@@ -52,7 +49,10 @@ export default function Reflection() {
           As I connect this visit with my career preparation, I want my faith to
           guide the decisions I make. Learning by study and faith gives me a way
           to approach uncertainty: I can continue developing my skills while
-          making space to consider what matters to me spiritually. Service gives
+          making space to consider what matters to me spiritually.
+        </p>
+        <p>
+          Service gives
           those skills a purpose, and humility and integrity guide how I want to
           use them. I want my professional growth to include useful work and
           honest communication, alongside the spiritual peace I felt in the
@@ -67,7 +67,9 @@ export default function Reflection() {
           felt that peace. Continuing that learning is one way I want to give my
           spiritual growth attention as I also prepare for my future work.
         </p>
-        <h3 className="week-four-reflection">Week 4 reflection on agency</h3>
+        <h3 id="agency-reflection" tabIndex={-1} className="week-four-reflection">
+          Week 4 reflection on agency
+        </h3>
         <p>
           The temple visit gives me a starting point for considering how I use
           my agency now. Peace can help me decide what matters, but I still need
@@ -103,7 +105,10 @@ export default function Reflection() {
           that the deployed service and account permissions work. Keeping that
           distinction in the report is a practical application of integrity. I
           want employers and users to be able to trust what I say about my work,
-          including what remains unfinished. In my tutoring work, I face a
+          including what remains unfinished.
+        </p>
+        <p>
+          In my tutoring work, I face a
           related responsibility: guide someone toward understanding instead of
           simply supplying an answer. In both settings, my choices affect
           another person’s ability to move forward.
