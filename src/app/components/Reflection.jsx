@@ -144,6 +144,10 @@ export default function Reflection() {
           </li>
         </ul>
         <p>
+          I will carry these commitments forward in my{" "}
+          <a href="#action-plan">Action Plan</a>.
+        </p>
+        <p>
           My progress depends on choices I can repeat: begin useful work, listen
           when someone identifies a weakness, and describe the results honestly.
           These actions give practical meaning to the spiritual principles I

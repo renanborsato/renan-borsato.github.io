@@ -8,6 +8,7 @@ const sections = [
   ["faith", "Faith & technology"],
   ["ethics", "Ethics"],
   ["reflection", "Reflection"],
+  ["action-plan", "Action Plan"],
   ["references", "References"],
   ["contact", "Contact"],
 ];

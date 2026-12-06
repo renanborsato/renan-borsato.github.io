@@ -4,7 +4,7 @@ import SectionHeading from "./SectionHeading";
 export default function Contact() {
   return (
     <section id="contact" aria-labelledby="contact-title" tabIndex={-1} className="section">
-      <SectionHeading number="08" title="Contact"><span id="contact-title">Let’s connect.</span></SectionHeading>
+      <SectionHeading number="09" title="Contact"><span id="contact-title">Let’s connect.</span></SectionHeading>
       <p className="prose">I’m preparing for opportunities in software development. I’d welcome a conversation about useful projects, learning, and ways I can contribute.</p>
 
       <div className="contact-links">
