@@ -1,10 +1,11 @@
 import Image from "next/image";
+import publicAsset from "../../lib/publicAsset";
 import { introduction } from "../data/portfolio";
 
 export default function Hero() {
   return <section id="home" aria-labelledby="home-title" tabIndex={-1} className="hero section">
     <div className="hero-intro">
-      <div className="portrait-wrap"><Image src="/headshot_nobg.png" alt="Renan Borsato" width={256} height={256} priority unoptimized className="portrait" /></div>
+      <div className="portrait-wrap"><Image src={publicAsset("/headshot_nobg.png")} alt="Renan Borsato" width={256} height={256} priority unoptimized className="portrait" /></div>
       <div>
         <p className="eyebrow">Hey there! I’m</p>
         <h1 id="home-title">Renan Borsato</h1>

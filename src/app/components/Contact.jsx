@@ -1,4 +1,5 @@
 import Image from "next/image";
+import publicAsset from "../../lib/publicAsset";
 import SectionHeading from "./SectionHeading";
 
 export default function Contact() {
@@ -13,7 +14,7 @@ export default function Contact() {
         >
           <Image
             unoptimized
-            src="/email.svg"
+            src={publicAsset("/email.svg")}
             alt=""
             width={24}
             height={24}
@@ -27,7 +28,7 @@ export default function Contact() {
         >
           <Image
             unoptimized
-            src="/linkedin.svg"
+            src={publicAsset("/linkedin.svg")}
             alt=""
             width={24}
             height={24}
@@ -35,7 +36,7 @@ export default function Contact() {
           />
           <span>LinkedIn</span>
         </a>
-        <a href="https://github.com/renan-borsato"><Image unoptimized src="/github.svg" alt="" width={24} height={24} className="dark:invert" /><span>GitHub</span></a>
+        <a href="https://github.com/renan-borsato"><Image unoptimized src={publicAsset("/github.svg")} alt="" width={24} height={24} className="dark:invert" /><span>GitHub</span></a>
       </div>
     </section>
   );

@@ -1,11 +1,12 @@
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import publicAsset from "../lib/publicAsset";
 
 export const metadata = {
   title: "Renan Borsato | Portfolio",
   icons: {
-    icon: "/favicon.ico",
+    icon: publicAsset("/favicon.ico"),
   },
   description: "Renan Borsato, IT student at Ensign College. Explore my résumé, robotics and teaching experience, and commitments to service, learning, and integrity.",
 };
